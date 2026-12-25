@@ -1,0 +1,10 @@
+# Sürümler kurulumdan sonra `pip freeze > requirements.lock` ile sabitlenecek.
+torch
+transformers
+sentence-transformers
+datasets
+einops
+numpy
+pandas
+pyarrow
+matplotlib
