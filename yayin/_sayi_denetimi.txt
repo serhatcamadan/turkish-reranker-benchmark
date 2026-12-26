@@ -1,0 +1,4 @@
+- `blog_medium.md` (tr): 0 eşleşmeyen sayı
+- `linkedin_gonderi.md` (tr): 0 eşleşmeyen sayı
+- `README.tr.md` (tr): 0 eşleşmeyen sayı
+- `README.md` (en): 0 eşleşmeyen sayı

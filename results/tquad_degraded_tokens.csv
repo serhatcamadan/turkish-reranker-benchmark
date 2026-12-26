@@ -1,0 +1,10 @@
+qid,worst_drop,gold_pair_tokens,truncated_at_512,query
+5538,0.5693234419266069,47,False,Ahi Mehmet Çelebi'nin işi nedir ?
+2761,0.36907024642854247,69,False,İbn Kesir’in kaynak bir eser olarak tabir edilen eserinin adı nedir?
+3371,0.36907024642854247,76,False,Fuat Sezgin nerede doğmuştur?
+5581,0.36907024642854247,129,False,"SAGUARX5, SAGUAR X4 aracının hangi parçasını kullanarak üretildi? "
+5662,0.36907024642854247,1725,True,SAGUAR X5 vs SAGUAR X4 arasindaki farki nedir?
+5667,0.36907024642854247,1721,True,SAGUAR X5 normal bir araba ile ne fark i var?
+7463,0.36907024642854247,53,False,Hoca Sadeddin Efendi kaç yılları arasında yaşamıştır?
+5618,0.20025319549806447,1719,True,SAGUAR X5’in Arka Fren Tipi?
+5626,0.06932344192660694,1722,True,SAGUAR X5’ ne tipi yönlendirme Mekanizma kullanıyor?

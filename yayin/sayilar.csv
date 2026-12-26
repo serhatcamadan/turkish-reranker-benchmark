@@ -1,0 +1,103 @@
+anahtar,deger,kaynak
+min_gain,"0,03",src/config.py MIN_GAIN
+max_ms,500,src/config.py MAX_EXTRA_MS
+n_boot,10.000,src/config.py BOOTSTRAP_SAMPLES
+n_pairs,45.000,results/full_run_meta.json n_pairs
+elapsed_min,7,results/full_run_meta.json elapsed_s / 60
+recall50,"0,99",results/candidates_meta.json recall@50
+n_q_total,300,results/results.csv satır / 4
+n_msm,200,results/summary.csv n (msmarco)
+base_msm,"0,898",results/summary.csv base_ndcg10 (msmarco)
+gain_bge_msm,"+0,062","results/summary.csv gain (msmarco, bge)"
+lo_bge_msm,"0,032","results/summary.csv ci_low (msmarco, bge)"
+hi_bge_msm,"0,095","results/summary.csv ci_high (msmarco, bge)"
+ms_bge_msm,294,"results/summary.csv median_ms (msmarco, bge)"
+maxms_bge_msm,403,"results/summary.csv max_ms (msmarco, bge)"
+gain_bgetr_msm,"+0,060","results/summary.csv gain (msmarco, bge-tr)"
+lo_bgetr_msm,"0,031","results/summary.csv ci_low (msmarco, bge-tr)"
+hi_bgetr_msm,"0,092","results/summary.csv ci_high (msmarco, bge-tr)"
+ms_bgetr_msm,295,"results/summary.csv median_ms (msmarco, bge-tr)"
+maxms_bgetr_msm,397,"results/summary.csv max_ms (msmarco, bge-tr)"
+gain_jina_msm,"+0,056","results/summary.csv gain (msmarco, jina)"
+lo_jina_msm,"0,026","results/summary.csv ci_low (msmarco, jina)"
+hi_jina_msm,"0,088","results/summary.csv ci_high (msmarco, jina)"
+ms_jina_msm,123,"results/summary.csv median_ms (msmarco, jina)"
+maxms_jina_msm,161,"results/summary.csv max_ms (msmarco, jina)"
+gain_min_msm,"+0,056",results/summary.csv gain min (msmarco)
+gain_max_msm,"+0,062",results/summary.csv gain max (msmarco)
+ms_min_msm,123,results/summary.csv median_ms min (msmarco)
+ms_max_msm,295,results/summary.csv median_ms max (msmarco)
+max_ms_all_msm,403,results/summary.csv max_ms max (msmarco)
+n_tq,100,results/summary.csv n (tquad)
+base_tq,"0,859",results/summary.csv base_ndcg10 (tquad)
+gain_bge_tq,"+0,065","results/summary.csv gain (tquad, bge)"
+lo_bge_tq,"0,028","results/summary.csv ci_low (tquad, bge)"
+hi_bge_tq,"0,101","results/summary.csv ci_high (tquad, bge)"
+ms_bge_tq,1.170,"results/summary.csv median_ms (tquad, bge)"
+maxms_bge_tq,1.251,"results/summary.csv max_ms (tquad, bge)"
+gain_bgetr_tq,"+0,068","results/summary.csv gain (tquad, bge-tr)"
+lo_bgetr_tq,"0,031","results/summary.csv ci_low (tquad, bge-tr)"
+hi_bgetr_tq,"0,106","results/summary.csv ci_high (tquad, bge-tr)"
+ms_bgetr_tq,1.169,"results/summary.csv median_ms (tquad, bge-tr)"
+maxms_bgetr_tq,1.239,"results/summary.csv max_ms (tquad, bge-tr)"
+gain_jina_tq,"+0,058","results/summary.csv gain (tquad, jina)"
+lo_jina_tq,"0,021","results/summary.csv ci_low (tquad, jina)"
+hi_jina_tq,"0,096","results/summary.csv ci_high (tquad, jina)"
+ms_jina_tq,540,"results/summary.csv median_ms (tquad, jina)"
+maxms_jina_tq,610,"results/summary.csv max_ms (tquad, jina)"
+gain_min_tq,"+0,058",results/summary.csv gain min (tquad)
+gain_max_tq,"+0,068",results/summary.csv gain max (tquad)
+ms_min_tq,540,results/summary.csv median_ms min (tquad)
+ms_max_tq,1.170,results/summary.csv median_ms max (tquad)
+max_ms_all_tq,1.251,results/summary.csv max_ms max (tquad)
+n_better_bge,29,"results/summary.csv n_better (msmarco, bge)"
+n_worse_bge,7,"results/summary.csv n_worse (msmarco, bge)"
+n_same_bge,164,"results/summary.csv n_same (msmarco, bge)"
+pct_same,82,"results/summary.csv n_same / n (msmarco, bge)"
+ci_half,"0,031","results/summary.csv (ci_high - ci_low) / 2 (msmarco, bge)"
+ft_msm,"−0,0025",results/finetune_effect.csv diff (msmarco)
+ft_msm_lo,"−0,0093",results/finetune_effect.csv ci_low (msmarco)
+ft_msm_hi,"0,0038",results/finetune_effect.csv ci_high (msmarco)
+ft3_msm,"−0,003","results/finetune_effect.csv diff_bgetr_minus_bge (msmarco), 3 basamak"
+ft3_msm_lo,"−0,009","results/finetune_effect.csv ci_low (msmarco), 3 basamak"
+ft3_msm_hi,"+0,004","results/finetune_effect.csv ci_high (msmarco), 3 basamak"
+ft_tq,"+0,0037",results/finetune_effect.csv diff (tquad)
+ft_tq_lo,"0,0000",results/finetune_effect.csv ci_low (tquad)
+ft_tq_hi,"0,0111",results/finetune_effect.csv ci_high (tquad)
+ft3_tq,"+0,004","results/finetune_effect.csv diff_bgetr_minus_bge (tquad), 3 basamak"
+ft3_tq_lo,"0,000","results/finetune_effect.csv ci_low (tquad), 3 basamak"
+ft3_tq_hi,"+0,011","results/finetune_effect.csv ci_high (tquad), 3 basamak"
+ft_diff_questions,7,results/finetune_effect.csv n_better + n_worse
+deg_any,11,results/results.csv (msmarco): en az bir model tabandan düşük
+deg_all3,4,results/results.csv (msmarco): üç model de tabandan düşük
+deg_tq,9,results/results.csv (tquad): en az bir model tabandan düşük
+deg_tq_trunc,4,results/tquad_degraded_tokens.csv truncated_at_512
+drift_first,256,results/full_times.csv bge msmarco ilk 1/3 medyan
+drift_last,308,results/full_times.csv bge msmarco son 1/3 medyan
+margin_ms_min,205,results/decision.csv sure_payi_ms min
+margin_ms_max,377,results/decision.csv sure_payi_ms max
+margin_gain_min,"0,026",results/decision.csv kazanc_payi min
+margin_gain_max,"0,032",results/decision.csv kazanc_payi max
+tok_max_msm,172,results/token_lengths_summary.csv max_tokens (msmarco)
+tok_max_tq,2.880,results/token_lengths_summary.csv max_tokens (tquad)
+tok_over_tq,164,results/token_lengths_summary.csv n_over_limit (tquad)
+tok_pct_tq,"3,28",results/token_lengths_summary.csv pct_over_limit (tquad)
+tok_trunc_approx,1.720,"results/tquad_degraded_tokens.csv medyan (kesilenler), 10'a yuvarlı"
+qid_138941,138941,results/degraded_msmarco.md
+qid_473100,473100,results/degraded_msmarco.md
+qid_756105,756105,results/degraded_msmarco.md
+qid_217005,217005,results/degraded_msmarco.md
+qid_550248,550248,results/degraded_msmarco.md
+drop_0_2d,"0,00","results/degraded_msmarco.md düşüş değeri, 2 basamak"
+drop_0_3d,"0,000","results/degraded_msmarco.md düşüş değeri, 3 basamak"
+drop_1_2d,"0,37","results/degraded_msmarco.md düşüş değeri, 2 basamak"
+drop_1_3d,"0,369","results/degraded_msmarco.md düşüş değeri, 3 basamak"
+drop_2_2d,"0,50","results/degraded_msmarco.md düşüş değeri, 2 basamak"
+drop_2_3d,"0,500","results/degraded_msmarco.md düşüş değeri, 3 basamak"
+drop_3_2d,"0,69","results/degraded_msmarco.md düşüş değeri, 2 basamak"
+drop_3_3d,"0,685","results/degraded_msmarco.md düşüş değeri, 3 basamak"
+elig_after,31.459,data/msmarco/VERSION.json selected
+dropped_q,21.408,data/msmarco/VERSION.json note
+n_verdict_deger,3,results/decision.csv karar == DEĞER
+corpus_msm,10.000,data/msmarco/VERSION.json corpus_size
+corpus_tq,275,data/tquad/VERSION.json corpus_size
