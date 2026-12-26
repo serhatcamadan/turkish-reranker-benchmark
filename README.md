@@ -10,7 +10,7 @@ Bu bir uygulama değil, küçük bir deney. Embedding modeli her soru için en y
 
 | Parça | Seçim |
 |---|---|
-| Ana set | `alibayram/trmteb-retrieval-mini`, msmarco split'i (200 soru, 10.000 pasaj). Çeviri kaynağı belirtilmemiş. |
+| Ana set | `trmteb/msmarco-tr`'den kurulan mini set (200 soru, 10.000 pasaj; test split, seed 42). Makine çevirisi; kaynak `parsak/msmarco-tr`. |
 | Kontrol seti | `trmteb/tquad` (100 soru, 275 pasaj, özgün Türkçe) |
 | Taban | `intfloat/multilingual-e5-base`, reranker'sız |
 | Reranker 1 | `BAAI/bge-reranker-v2-m3` |
@@ -39,7 +39,7 @@ Bütün modeller aynı makinede, aynı koşullarda çalışır. Ölçüm tek Col
 
 ## Karar kuralı (ölçümden önce yazıldı)
 
-Karar seti: alibayram/trmteb-retrieval-mini, msmarco (200 soru).
+Karar seti: trmteb/msmarco-tr'den kurulan mini set, msmarco (200 soru).
 Kural her reranker'a ayrı uygulanır. Fark = reranker - taban, nDCG@10.
 Aralık: soru düzeyinde eşli bootstrap, 10.000 örnek, %95.
 Ek süre: 50 adayı sıralamanın soru başına medyanı, ısınma hariç.
@@ -56,6 +56,13 @@ TQuAD kararı değiştirmez, ayrı raporlanır:
   "özgün Türkçe kontrol setinde doğrulanmadı" notuyla verilir.
 
 Eşikler sonuç görüldükten sonra değiştirilmez.
+
+### Düzeltme (ölçümden önce, Faz 1)
+
+Kuralın ilk sürümü karar seti olarak `alibayram/trmteb-retrieval-mini` (msmarco) diyordu. Bu sete erişim isteği Hugging Face'te reddedildi. Hiçbir ölçüm yapılmadan, karar seti `trmteb/msmarco-tr` (herkese açık, aynı çeviri kaynağı) üzerinden seed 42 ile kurulan 200 soru / 10.000 pasajlık mini set olarak değiştirildi. Eşikler (0,03; 500 ms; %95 aralık; 10.000 örnek) ve karar mantığı değişmedi.
+Sonuç: Bu set `alibayram` mini setinin kendisi değildir; onunla birebir karşılaştırılamaz.
+
+Kurulum: `trmteb/msmarco-tr` test split'inde etiketlerin yaklaşık %40'ı korpusta olmayan pasajı gösterdiği için (depo kusuru), önce doğru pasajı eksik olan sorular elendi (52.799 sorudan 31.459'u kaldı); 200 soru bunlardan seed 42 ile seçildi. Havuz = bu soruların doğru pasajları + seed 42 ile seçilmiş rastgele dağıtıcılar (toplam 10.000). Dağıtıcıların rastgele olması, zor negatifli bir havuza göre aramayı kolaylaştırır; taban nDCG@10 yüksek çıkarsa Faz 4'te raporlanacak.
 
 ## Akış
 

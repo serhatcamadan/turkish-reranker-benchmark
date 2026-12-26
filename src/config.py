@@ -16,7 +16,9 @@ RERANKERS = {
 }
 
 # Veri
-MAIN_DATASET = "alibayram/trmteb-retrieval-mini"  # config: queries / corpus, split: msmarco
+MAIN_DATASET = "trmteb/msmarco-tr"  # test split; mini set seed ile kurulur (src/data.py)
+MAIN_N_QUESTIONS = 200
+MAIN_CORPUS_SIZE = 10_000
 CONTROL_DATASET = "trmteb/tquad"
 
 # Ölçüm koşulları (tüm modellerde aynı)
