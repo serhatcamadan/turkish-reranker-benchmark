@@ -1,0 +1,24 @@
+{
+  "embedder": "intfloat/multilingual-e5-base",
+  "device": "mps",
+  "top_k": 50,
+  "max_length": 512,
+  "sha256": "f1b066d62dd6cce8ad774579c17a74c219f2e652d6e536a4fe6c8300ae33ff94",
+  "rows": 15000,
+  "report": {
+    "msmarco": {
+      "n_questions": 200,
+      "recall@50 (tavan)": 0.99,
+      "nDCG@10 taban": 0.8977,
+      "nDCG@10 oracle": 0.99,
+      "bosluk (oracle - taban)": 0.0923
+    },
+    "tquad": {
+      "n_questions": 100,
+      "recall@50 (tavan)": 0.99,
+      "nDCG@10 taban": 0.8588,
+      "nDCG@10 oracle": 0.99,
+      "bosluk (oracle - taban)": 0.1312
+    }
+  }
+}

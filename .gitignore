@@ -7,4 +7,6 @@ __pycache__/
 # veri ve model önbelleği
 data/*
 !data/.gitkeep
+# donmuş aday listesi (Faz 2): repoya girer, değişmez
+!data/candidates.parquet
 .cache/
