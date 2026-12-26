@@ -1,10 +1,14 @@
-# Sürümler kurulumdan sonra `pip freeze > requirements.lock` ile sabitlenecek.
-torch
-transformers
-sentence-transformers
-datasets
-einops
+# Faz 3+: reranker hattı (Mac'te test edilen sürümler; Colab'da torch önceden kurulu gelir, sürümü çıktıya yazılır).
+# transformers 5.x ile jina'nın özel kodu çöker (create_position_ids_from_input_ids kaldırıldı) -> 4.46.3'e sabit.
+transformers==4.46.3
+tokenizers==0.20.3
+einops==0.8.2
+sentencepiece==0.2.3
 numpy
 pandas
 pyarrow
 matplotlib
+# torch: Mac testinde 2.16.0
+
+# Yalnızca Faz 1-2 (veri ve aday üretimi, Mac'te ana .venv'de yapıldı; Colab'da gerekmez):
+# datasets, sentence-transformers, huggingface_hub
