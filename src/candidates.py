@@ -18,16 +18,12 @@ from sentence_transformers import SentenceTransformer
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import DATA_DIR, EMBEDDER, MAX_LENGTH, RESULTS_DIR, SEED, TOP_K  # noqa: E402
 from metrics import ndcg_at_k, oracle_ndcg_at_k, recall_at_k  # noqa: E402
+from textutil import passage_text  # noqa: E402
 
 SETS = ["msmarco", "tquad"]
 OUT = DATA_DIR / "candidates.parquet"
 ENCODE_BATCH = 32
 
-
-def passage_text(title: str, text: str) -> str:
-    """Modellere giden pasaj metni. Başlık varsa öne eklenir. Faz 3 reranker'ları da AYNI metni almalı."""
-    title = (title or "").strip()
-    return f"{title}. {text}" if title else text
 
 
 def main():
