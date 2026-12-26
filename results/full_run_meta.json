@@ -1,0 +1,25 @@
+{
+  "started": "2026-12-26 12:22:33",
+  "n_questions": 300,
+  "n_pairs": 45000,
+  "torch": "2.14.1+cu130",
+  "transformers": "4.46.3",
+  "gpu_state_start": "Tesla T4, 300 MHz, 1590 MHz, 49, 10.95 W",
+  "revisions": {
+    "bge": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "bge-tr": "5dbea7efe856e2e48f1bd4b7533d3053cd58d60e",
+    "jina": "9cfeff2df7d40d1b78e75e5e9cebec92a99813c9",
+    "e5": "d128750597153bb5987e10b1c3493a34e5a4502a"
+  },
+  "load_s": {
+    "bge": 18.1,
+    "bge-tr": 8.4,
+    "jina": 3.0
+  },
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "gpu_name": "Tesla T4",
+  "elapsed_s": 420.8,
+  "gpu_state_end": "Tesla T4, 660 MHz, 1590 MHz, 77, 38.49 W",
+  "finished": "2026-12-26 12:30:06"
+}
